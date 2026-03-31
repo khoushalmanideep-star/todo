@@ -1,0 +1,24 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "version": "0.0.0",
+  "homepage": "https://khoushalmanideep.github.io/todo-app",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "gh-pages": "^6.1.1",
+    "vite": "^5.0.0"
+  }
+}
